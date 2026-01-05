@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://dw2wexm2qb4n6"]
+
+[ext_resource type="PackedScene" uid="uid://dj0n6ymyokft2" path="res://scenes/player.tscn" id="1_nnsk1"]
+
+[node name="world" type="Node2D"]
+position = Vector2(-1, -5)
+
+[node name="player" parent="." instance=ExtResource("1_nnsk1")]
+position = Vector2(-1, 0)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+visible = false
+position = Vector2(7.000002, -7.9999986)
+scale = Vector2(0.23216614, -0.22159454)
